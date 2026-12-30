@@ -1,1 +1,1 @@
-core-liquidity 1798416361
+core-liquidity 1798610642
